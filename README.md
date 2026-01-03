@@ -16,3 +16,5 @@ MNIST data set
 <br />if you are using vs select view, other windows, python environment, then chose the right version
 <br />and through package(PyPl) with pip installation install them.
 <br />then chose the edited environment in top under the project name
+<br /># about the code
+<br />it train MNIST dataset and with trained data set u chose a image of 1 digit code and it tells what digit it is
